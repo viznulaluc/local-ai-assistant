@@ -74,6 +74,8 @@ local-ai-assistant/
 
 Application files such as "main.py" will be maintained outside ".venv".
 
+**Note: We use the Ollama Python library instead of calling its REST API directly. We could directly call ollama by using API: http://localhost:11434/api/chat**
+
 ---
 
 Progress: Python environment configured, Ollama installed, Qwen3 1.7B downloaded, and initial backend dependencies installed.
